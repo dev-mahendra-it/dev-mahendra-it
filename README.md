@@ -1,75 +1,113 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D0D0D&height=190&section=header&text=Mahendra&fontSize=62&fontColor=F59E0B&fontAlignY=42&desc=Free%20Fire%20APIs%20%C2%B7%20Bots%20%C2%B7%20OriginXdevs&descSize=16&descColor=8A8A8A&descAlignY=66&animation=fadeIn" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=F59E0B&center=true&vCenter=true&width=560&lines=Python+%7C+Node.js+%7C+Java+%7C+C;Shipping+Free+Fire+APIs+%26+bots;OriginXdevs+%7C+always+building" />
+
+<br>
+
+<img src="https://img.shields.io/badge/India-0D0D0D?style=flat-square&labelColor=0D0D0D&color=F59E0B" />
+<img src="https://img.shields.io/badge/Open%20to%20collabs-0D0D0D?style=flat-square&labelColor=0D0D0D&color=F59E0B" />
+<img src="https://komarev.com/ghpvc/?username=dev-mahendra-it&label=views&color=F59E0B&style=flat-square&labelColor=0D0D0D" />
+
+</div>
+
+<br>
+
+```console
+mahendra@dev ~ $ whoami
+Mahendra — I build APIs and bots, and learn by shipping.
+
+mahendra@dev ~ $ ls ~/projects
+freefire-api/     discord-bot/     originxdevs/
+
+mahendra@dev ~ $ cat stack.txt
+Python · Node.js · Java · C · Express · SQL Server
+
+mahendra@dev ~ $ contact
+discord  →  discord.gg/VMeHzEgVkE
+email    →  mahendra0111h@gmail.com
+github   →  github.com/dev-mahendra-it
+org      →  github.com/OriginXdevs
+
+mahendra@dev ~ $ █
+```
+
+<br>
+
+<h3 align="center">▎ What I'm building</h3>
+
+<table align="center">
+<tr>
+<td width="33%" align="center">
+
+**🔥 Free Fire API**
+
+Player stats, guild tools, ban checks.  
+`Node.js · Express · SQL Server`
+
+</td>
+<td width="33%" align="center">
+
+**🤖 Discord Bot**
+
+Moderation + Free Fire commands.  
+`Node.js · Discord.js`
+
+</td>
+<td width="33%" align="center">
+
+**🌐 OriginXdevs**
+
+Small dev hub for the APIs and bots.  
+`Everything above`
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<h3 align="center">▎ Stack</h3>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5EBE0,50:EDE0D4,100:E3D5C8&height=170&section=header&text=Mahendra&fontSize=54&fontColor=2B2118&fontAlignY=40&desc=Developer%20%C2%B7%20Free%20Fire%20APIs%20%C2%B7%20Bots&descSize=15&descColor=6B5D4F&descAlignY=64" />
+  <img src="https://skillicons.dev/icons?i=py,nodejs,java,c,express,mysql,git,github,vscode,linux&theme=dark&perline=10" />
+</p>
+
+<br>
+
+<h3 align="center">▎ Numbers</h3>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dev-mahendra-it&show_icons=true&hide_border=true&hide_title=true&bg_color=0D0D0D&icon_color=F59E0B&text_color=9A9A9A&title_color=F59E0B&count_private=true&include_all_commits=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-mahendra-it&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=F59E0B&text_color=9A9A9A&langs_count=6" />
 </p>
 
 <p align="center">
-  <em>Building small things that work — one commit at a time.</em>
+  <img src="https://streak-stats.demolab.com?user=dev-mahendra-it&background=0D0D0D&border=0D0D0D&stroke=9A9A9A&ring=F59E0B&fire=F59E0B&currStreakNum=F59E0B&sideNums=9A9A9A&currStreakLabel=F59E0B&sideLabels=6E6E6E&dates=6E6E6E" />
 </p>
+
+<br>
+
+<h3 align="center">▎ Connect</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=D97757&center=true&vCenter=true&width=600&lines=Python+%7C+Node.js+%7C+Java+%7C+C;Free+Fire+APIs+%26+Bots;OriginXdevs+%7C+Always+building" />
+  <a href="https://discord.gg/VMeHzEgVkE">
+    <img src="https://img.shields.io/badge/Discord-0D0D0D?style=for-the-badge&logo=discord&logoColor=F59E0B" />
+  </a>
+  <a href="mailto:mahendra0111h@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=F59E0B" />
+  </a>
+  <a href="https://github.com/dev-mahendra-it">
+    <img src="https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=F59E0B" />
+  </a>
+  <a href="https://github.com/OriginXdevs">
+    <img src="https://img.shields.io/badge/OriginXdevs-0D0D0D?style=for-the-badge&logo=github&logoColor=F59E0B" />
+  </a>
 </p>
 
-<p align="center">
-  <sub>📍 India &nbsp;·&nbsp; 🔨 Shipping OriginXdevs &nbsp;·&nbsp; 🌱 Learning web dev</sub>
-</p>
+<br>
 
----
-
-### 🧭 A bit about me
-
-I'm **Mahendra** — a developer who learns by shipping, not by watching tutorials.
-
-I build **Free Fire APIs** and **bots** (Discord, WhatsApp) that people actually use. My current stack is Python, Node.js, Java and C, and I'm slowly getting better at web development so the APIs have a clean front door.
-
-Most of my work lives under **[OriginXdevs](https://github.com/OriginXdevs)** — a small dev hub I'm building up.
-
----
-
-### 📦 What I'm shipping
-
-> 🔥 **Free Fire API** — Player stats, guild tools, ban checks. Built with Node.js + Express.  
-> 🤖 **Discord Bot** — Moderation + Free Fire commands, running 24/7.  
-> 🌐 **OriginXdevs** — A small dev hub for the APIs and bots I build.
-
----
-
-### 🛠 Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,nodejs,java,c,js,html,css,mysql,git,github,vscode,linux&theme=light&perline=12" />
-</p>
-
-<p align="center">
-  <sub>Express · REST APIs · Microsoft SQL Server · Nodemon</sub>
-</p>
-
----
-
-### 📊 Numbers
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=dev-mahendra-it&show_icons=true&border_color=E8E0D5&bg_color=FAF7F2&title_color=D97757&icon_color=D97757&text_color=2B2118&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-mahendra-it&layout=compact&bg_color=FAF7F2&title_color=D97757&text_color=2B2118&border_color=E8E0D5&langs_count=6" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=dev-mahendra-it&background=FAF7F2&border=E8E0D5&stroke=2B2118&ring=D97757&fire=D97757&currStreakNum=2B2118&sideNums=2B2118&currStreakLabel=D97757&sideLabels=6B5D4F&dates=8B7355" />
-</p>
-
----
-
-### 🌐 Find me
-
-<p align="center">
-  <a href="https://discord.gg/VMeHzEgVkE"><b>Discord</b></a> ·
-  <a href="mailto:mahendra0111h@gmail.com"><b>Email</b></a> ·
-  <a href="https://github.com/OriginXdevs"><b>OriginXdevs</b></a> ·
-  <a href="https://github.com/dev-mahendra-it"><b>GitHub</b></a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E3D5C8,50:EDE0D4,100:F5EBE0&height=100&section=footer" />
-</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D0D0D&height=90&section=footer&text=thanks%20for%20stopping%20by&fontSize=14&fontColor=6E6E6E&fontAlignY=55" />
+</div>
